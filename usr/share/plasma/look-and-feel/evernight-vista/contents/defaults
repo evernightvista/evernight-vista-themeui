@@ -14,10 +14,10 @@ name=evernight-vista
 cursorTheme=bibata-material-lilac
 
 [kwinrc][WindowSwitcher]
-LayoutName=flipswitch
+LayoutName=flip3d
 
 [kwinrc][DesktopSwitcher]
-LayoutName=flipswitch
+LayoutName=flip3d
 
 [kwinrc][org.kde.kdecoration2]
 library=org.kde.klassy
