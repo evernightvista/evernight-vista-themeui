@@ -43,7 +43,7 @@ if (geo.width > maximumWidth) {
 }
 
 var kickoff = panel.addWidget("org.miryugaming.startmenu")
-kickoff.writeConfig("favorites", ["preferred://browser", "systemsettings.desktop", "org.kde.dolphin.desktop", "org.kde.konsole.desktop", "vlc.desktop"])
+kickoff.writeConfig("favorites", ["preferred://browser", "systemsettings.desktop", "org.kde.dolphin.desktop", "org.kde.kwi.desktop", "vlc.desktop"])
 
 
 //panel.addWidget("org.kde.plasma.showActivityManager")
